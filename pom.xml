@@ -106,7 +106,7 @@
         <dependency>
             <groupId>club.minnced</groupId>
             <artifactId>jdave-native-linux-x86-64</artifactId>
-            <version>0.1.8</version>
+            <version>0.1.9</version>
         </dependency>
         <!--suppress VulnerableLibrariesLocal -->
         <dependency>
